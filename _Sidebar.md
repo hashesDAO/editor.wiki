@@ -1,4 +1,4 @@
-first link
+[Tutorial - Using Entropy to Create a Color Palette](https://github.com/hashesDAO/editor/wiki/Tutorial:-Adding-Entropy-to-Choose-a-Color-Palette)
 
 second link
 
