@@ -14,7 +14,7 @@
 [Tutorial - Post Processor Traits](https://github.com/hashesDAO/editor/wiki/Tutorial-%E2%80%90-Post-Processor-Traits)
 
 
-### Technical Deep Dive:
+### About Entropy:
 [Entropy Analysis of Binary Attributes](https://github.com/hashesDAO/editor/wiki/Entropy-Analysis-of-Binary-Attributes)
 
 [Other Examples of Onchain Entropy](https://github.com/hashesDAO/editor/wiki/Other-Examples-of-Onchain-Entropy)
