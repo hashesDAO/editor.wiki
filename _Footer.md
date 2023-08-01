@@ -1,0 +1,1 @@
+We intend to collect more code-based examples of other projects that use onchain entropy. If you'd like to contribute, please send me a DM at [@SydneyJason](https://twitter.com/hall_jason)
