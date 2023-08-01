@@ -2,6 +2,6 @@
 
 [Who We Are](https://github.com/hashesDAO/editor/wiki/Who-we-are)
 
-[Entropy Analysis of Binary Attributes]
+[Entropy Analysis of Binary Attributes](https://github.com/hashesDAO/editor/wiki/Entropy-Analysis-of-Binary-Attributes)
 
 Glossary
