@@ -26,7 +26,12 @@ The Traits engine is built in p5.js. Architecturally, we're using a [Functional 
 
 Not only does this architecture harness the entropy available on mainnet, but it also produces an infinitely composable canvas with complex results that would be impossible to program "top-down".
 
-Under the hood, we'll be using the scripty.sol library to push Traits to mainnet. Composable snippets of p5.js that can also be used for an infinite number of applications. 
+The vision for the Hashes Traits is to integrate three technical systems: 
+* Ethereum for open, immutable storage 
+* Hashes IP management platform & entropy
+* Framework to publish composable smart contracts w/ JS code via scripty.sol
+
+Under the hood, Traits V1 will use the scripty.sol library to push Traits to mainnet. Composable snippets of p5.js that can also be used for an infinite number of applications. 
 
 ### Marketplace
 In the short term we're focused on fostering a community of generative artists who can collaborate with others via onchain scripts. In the future, we can envision a marketplace of curated, generative art that results from Hashes entropy & stacks of Traits. 
