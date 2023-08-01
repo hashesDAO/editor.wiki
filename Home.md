@@ -22,3 +22,5 @@ We are on a mission to **stamp out random()** functions with the Traits system! 
 This further means that the generative art from the Traits system is always fully onchain. This art lives on Ethereum and doesn't require any third party image hosting.  
 
 # How it Works
+The Traits engine is built in p5.js. Architecturally, it takes a 
+
