@@ -1,4 +1,4 @@
-**Welcome to the Hashes Traits alpha release! **
+# Welcome to the Hashes Traits alpha release!
 
 We built the Traits system to be a collaborative playground to explore the entropy of on-chain Hashes. Hashes are an ERC-721 type NFT that forms the atomic unit of the Hashes DAO ecosystem.
 
