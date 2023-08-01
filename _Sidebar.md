@@ -19,6 +19,7 @@
 
 [Other Examples of Onchain Entropy](https://github.com/hashesDAO/editor/wiki/Other-Examples-of-Onchain-Entropy)
 
+### More
 [Who We Are](https://github.com/hashesDAO/editor/wiki/Who-we-are)
 
 Glossary
