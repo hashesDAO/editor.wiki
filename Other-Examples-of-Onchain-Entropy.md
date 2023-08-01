@@ -1,0 +1,16 @@
+Here at the Hashes DAO, we're excited about onchain, generative art. And we're also excited about all the entropy that is possible on chain. 
+
+That is why we built the Hashes Traits system with **no random() functions** in mind. 
+
+In other words, we want the art generated through Traits to be fully _onchain_ and _deterministic_. 
+
+_Onchain_ in that the art can be recreated by using data stored onchain. 
+
+And _deterministic_ in that the generated output can be exactly the same each time using the starting condition of the Hash as an input.
+
+This section highlights other onchain collections that derive their entropy entirely without the use of random().
+
+## Jackson NFT Collection
+The [Jackson NFT](https://www.jacksonnft.xyz/) is a multiplayer NFT collection launched in July 2022. The collection used onchain entropy at the time of mint to draw a rectangle with a unique color at a certain X,Y coordinate grid. As other minters added their Jacksons to the collection, your Jackson could collect additional brush strokes. 
+
+This is how the Jackson collection used the minter's ETH address for its entropy:
