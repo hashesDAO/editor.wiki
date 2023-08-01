@@ -1,8 +1,8 @@
-# Welcome to the Hashes Traits alpha release!
+# Welcome to the Hashes Traits 0.9 - Alpha release!
 
-We built the Traits system to be a collaborative playground to explore the entropy of on-chain Hashes. Hashes are an ERC-721 type NFT that forms the atomic unit of the Hashes DAO ecosystem.
+We built the Traits system as a collaborative playground to explore the entropy of on-chain, mainnet [Hashes](https://thehashes.xyz/about). Hashes are an ERC-721 NFT that forms the atomic unit of the Hashes DAO ecosystem.
 
-The Hashes Traits system has three envisioned parts to it:
+The Hashes Traits system is envisioned in three parts:
 
 # Traits Collector View  
 This is an artistic canvas to explore the visualization of existing Traits. 
@@ -22,5 +22,11 @@ We are on a mission to **stamp out random()** functions with the Traits system! 
 This further means that the generative art from the Traits system is always fully onchain. This art lives on Ethereum and doesn't require any third party image hosting.  
 
 # How it Works
-The Traits engine is built in p5.js. Architecturally, it takes a 
+The Traits engine is built in p5.js. Architecturally, we're using a [Functional Composition](https://en.wikipedia.org/wiki/Function_composition) paradigm. As you start to stack different Traits together, the output of that p5.js script becomes the input for the next p5.js script. 
 
+Not only does this architecture harness the entropy available on mainnet, but it also produces an infinitely composable canvas with complex results that would be impossible to program "top-down".
+
+Under the hood, we'll be using the scripty.sol library to push Traits to mainnet. Composable snippets of p5.js that can also be used for an infinite number of applications. 
+
+# Marketplace
+In the short term we're focused on fostering a community of generative artists who can collaborate with others via onchain scripts. In the future, we can envision a marketplace of curated, generative art that results from Hashes entropy & stacks of Traits. 
