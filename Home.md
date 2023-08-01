@@ -31,6 +31,6 @@ Under the hood, we'll be using the scripty.sol library to push Traits to mainnet
 ### Marketplace
 In the short term we're focused on fostering a community of generative artists who can collaborate with others via onchain scripts. In the future, we can envision a marketplace of curated, generative art that results from Hashes entropy & stacks of Traits. 
 
-We're technologists, not artists. But we're excited about the possibilities of Hashes Traits and can't wait to see what happens when we start collaborating with generative artists.  
+We're technologists and generative art enthusiasts. We're excited about the possibilities of Hashes Traits and can't wait to see what happens when we start collaborating with generative artists.  
 
 ![](https://github.com/hashesDAO/editor/assets/70988429/1589f725-3ac2-434a-b163-404df46aed4e)
