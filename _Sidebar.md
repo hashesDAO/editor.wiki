@@ -1,5 +1,5 @@
 [Tutorial - Using Entropy to Create a Color Palette](https://github.com/hashesDAO/editor/wiki/Tutorial:-Adding-Entropy-to-Choose-a-Color-Palette)
 
-second link
+[Who We Are](https://github.com/hashesDAO/editor/wiki/Who-we-are)
 
-third link
+Glossary
