@@ -13,8 +13,8 @@ We believe in:
 We are big fans of generative art, onchain art. We are NFT collectors, creators, and tinkerers.
 
 The Dev Studio team comprises:
-* DMath - front end, APIs, back end, product management, skateboarding.
-* CookedCookee - solidity, algorithms, chasing the Spurious Dragon.
-* Styblova - designer, style, abstract grotesque discoteque.
-* SydneyJason - product management, algorithms, collector of entropy.
-* Binmaker - architecture, computer scientist, advisor.
+* [DMath](https://www.dmath.is/) - front end, APIs, back end, product management, skateboarding.
+* [CookedCookee](https://twitter.com/0x_cooki) - solidity, algorithms, chasing the Spurious Dragon.
+* [jana stýblová](https://twitter.com/styblova) - designer, style, abstract grotesque discoteque.
+* [SydneyJason](https://twitter.com/hall_jason) - product management, algorithms, collector of entropy.
+* [Binmaker](https://twitter.com/binmaker) - architecture, computer scientist, advisor.
