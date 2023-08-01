@@ -1,6 +1,6 @@
 # Who we are
 
-The Hashes DAO Dev Studio is made up a ragtag group of technologists and NFT collectors. We're still not entirely sure if we found the Hashes, or the Hashes found us, but we'll run with it. 
+The Hashes DAO Dev Studio is made up a ragtag group of technologists and NFT collectors. We're still not entirely sure if we found the Hashes, or the Hashes found us, but we'll run with that. 
 
 We believe in:
 
@@ -10,7 +10,7 @@ We believe in:
 * On-chain native projects
 * On-chain entropy
 
-We are big fans of generative art, onchain art. We are NFT collectors, creators, and tinkerers.
+We are big fans of generative, onchain art. We are NFT collectors, creators, and tinkerers.
 
 The Dev Studio team comprises:
 * [DMath](https://www.dmath.is/) - front end, APIs, back end, product management, skateboarding.
