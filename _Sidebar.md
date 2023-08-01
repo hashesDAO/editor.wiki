@@ -1,4 +1,5 @@
 ### Types of Traits
+[Overview of Traits](https://github.com/hashesDAO/editor/wiki/Types-of-Traits)
 
 
 ### Tutorials
