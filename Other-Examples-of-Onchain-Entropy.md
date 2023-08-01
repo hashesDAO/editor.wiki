@@ -16,3 +16,7 @@ The [Jackson NFT](https://www.jacksonnft.xyz/) is a multiplayer NFT collection l
 This is how the Jackson collection used the minter's ETH address for its entropy:
 
 ![](https://github.com/hashesDAO/editor/assets/70988429/ca8cbea2-0c1d-4730-a76e-78fed614f01f)
+
+
+***
+We intend to collect more code-based examples of other projects that use onchain entropy. If you'd like to contribute, please send me a DM at [@SydneyJason](https://twitter.com/hall_jason)
