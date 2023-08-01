@@ -4,7 +4,7 @@ We built the Traits system as a collaborative playground to explore the entropy 
 
 The Hashes Traits system is envisioned in three parts:
 
-# Traits Collector View  
+### Traits Collector View  
 This is an artistic canvas to explore the visualization of existing Traits. 
 
 In this alpha version, Collectors can: 
@@ -12,7 +12,7 @@ In this alpha version, Collectors can:
 * Choose to work with an existing Hashes NFT OR create a new one
 * Save the output of the stack of Traits to update their Hash
 
-# Traits Artist View  
+### Traits Artist View  
 While this functionality is still in the works by the Hashes Dev Studio, we're excited about the possibilities that the Traits system opens up to the p5.js generative artist community.
 
 The Traits system renders images using onchain entropy. It does this via a p5.js engine that embeds one Trait into the next. 
@@ -21,12 +21,16 @@ We are on a mission to **stamp out random()** functions with the Traits system! 
 
 This further means that the generative art from the Traits system is always fully onchain. This art lives on Ethereum and doesn't require any third party image hosting.  
 
-# How it Works
+#### How it Works
 The Traits engine is built in p5.js. Architecturally, we're using a [Functional Composition](https://en.wikipedia.org/wiki/Function_composition) paradigm. As you start to stack different Traits together, the output of that p5.js script becomes the input for the next p5.js script. 
 
 Not only does this architecture harness the entropy available on mainnet, but it also produces an infinitely composable canvas with complex results that would be impossible to program "top-down".
 
 Under the hood, we'll be using the scripty.sol library to push Traits to mainnet. Composable snippets of p5.js that can also be used for an infinite number of applications. 
 
-# Marketplace
+### Marketplace
 In the short term we're focused on fostering a community of generative artists who can collaborate with others via onchain scripts. In the future, we can envision a marketplace of curated, generative art that results from Hashes entropy & stacks of Traits. 
+
+We're technologists, not artists. But we're excited about the possibilities of Hashes Traits and can't wait to see what happens when we start collaborating with generative artists.  
+
+![](https://github.com/hashesDAO/editor/assets/70988429/1589f725-3ac2-434a-b163-404df46aed4e)
