@@ -68,4 +68,7 @@ Finally, to visualize the 64 different RGB colors, we created a simple algorithm
 
         drawCircles(canvasSize / 2, canvasSize / 2, canvasSize, numCircles);
 ```
-![](https://github.com/hashesDAO/editor/assets/70988429/35361b63-2898-473e-a8d6-6f9dc3401e9a)
+
+Here are a few example outputs using this code:
+| ![](https://github.com/hashesDAO/editor/assets/70988429/35361b63-2898-473e-a8d6-6f9dc3401e9a) | ![](https://github.com/hashesDAO/editor/assets/70988429/e0a90ad2-45ca-4f0a-9ab2-d061f0feb01c) |
+|:---:|:---:|
