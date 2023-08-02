@@ -1,6 +1,6 @@
 While there are many ways to use on-chain entropy to influence generative algorithms, let's take a look at a few examples that we use for some basic color palettes in the Hashes Traits system.
 
-A Hash is a 64-digit hexadecimal value. While there are many ways to slice a Hash to produce 3 values for an RGB color model, we chose to use three 21-digit hash chunks and selectively ignore one digit in the Hash.  
+A Hash is a 64-digit hexadecimal value. We chose to use three 21-digit hash chunks and selectively ignore one digit in the Hash in order to produce 3 unique values for an RGB color model.  
 
 In this p5.js code, we have a wrapper function that delivers the 64-digit Hashes from our database, along with a '0x' prescript. To initiate our script, we define some arrays and drop the '0x' to get the raw hexadecimal value.
 
