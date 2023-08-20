@@ -12,10 +12,12 @@ To start the script, we use the following code to declare the canvas context tha
 
 Next, we set up some data from the Hashes library to use as entropy later in the script. Specifically, we're loading the longestStreakOf0s, longestStreakOf1s, and then set a simple if/then statement to choose the largest of the two values:
 
-`        hash = hash.slice(2);`
-        `let zeros = lib.longestStreakOf0s(hash);`
-        `let ones = lib.longestStreakOf1s(hash);`
-`        let applySize = Math.max(zeros, ones);`
+```
+        hash = hash.slice(2);
+        let zeros = lib.longestStreakOf0s(hash);
+        let ones = lib.longestStreakOf1s(hash);
+        let applySize = Math.max(zeros, ones);
+```
 
 Next, we run some binary math to count the number of 0s and 1s in the binary representation of the hash:
 
