@@ -2,6 +2,9 @@ In this tutorial, we'll use a Hash as seed value to implement a simple glitch fi
 
 As a reminder Post Processor Traits are responsible for performing any final modifications to the canvas context after all other traits have been executed. Post-processor traits take a canvas context as input, modify it, and then return it as output.
 
+<img width="802" alt="Screenshot 2023-08-20 at 4 50 13 PM" src="https://github.com/hashesDAO/editor/assets/70988429/68165c13-3818-44d9-81d1-51caacd0ac22">
+
+
 To start the script, we use the following code to declare the canvas context that is assumed to be created by other Traits:
 
 ```  return function(inputFn) {
@@ -90,3 +93,7 @@ Finally, we call the applyGlitch function with a number of variables and close o
     }
   }
 ```
+
+While this script creates a simple glitch algorithm, we like that it's *deterministic* and applies the unique entropy from each seed Hash. Combined with other visual Traits that produce unique colors, it can provide the basis for some fun outputs!
+
+ 
