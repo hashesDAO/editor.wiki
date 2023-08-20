@@ -85,7 +85,8 @@ And we set up the deterministicRandom variable to introduce noise without using 
 Finally, we call the applyGlitch function with a number of variables and close out the inputFn and outputFn:
 
 ```
-        applyGlitch(0, p5.height / (applySize / 2), p5.width, p5.height / (applySize / 2), 10, count0s, count1s); // Apply glitch to the bottom half of the image
+      // Apply glitch to a selection of the Canvas based on applySize, count0s and count1s for entropy 
+      applyGlitch(0, p5.height / (applySize / 2), p5.width, p5.height / (applySize / 2), 10, count0s, count1s); 
     }
   }
-
+```
