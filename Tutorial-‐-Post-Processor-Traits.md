@@ -61,28 +61,31 @@ This applyGlitch function uses a number of different calculations to provide a *
 
 And we set up the deterministicRandom variable to introduce noise without using a random() function:
 
-`        function applyGlitch(x, y, w, h, shiftAmount, count0s, count1s) {`
-            `for (let offsetY = 0; offsetY < h; offsetY++) {`
-                `let normalizedOffsetY = p5.map(offsetY, 0, h, 0, 1);`
-                `let ratio = (count0s/count1s);    `
-                `// Introduce variability based on the normalizedOffsetY`
-                `let variabilityFactor = p5.map(normalizedOffsetY, 0, 1, ratio, lib.maxDrift(hash));`
-                `let deterministicRandom = p5.floor(p5.map(p5.noise(normalizedOffsetY * variabilityFactor), 0, 1, -shiftAmount, shiftAmount + 1));                `
-                `for (let i = 0; i < w; i++) {`
-                  `let srcX = i;`
-                  `let srcY = offsetY + deterministicRandom;`
-                  `srcY = p5.constrain(srcY, 0, p5.height - 1);`
-                  `let srcColor = p5.get(x + srcX, y + srcY);`
-                  `p5.set(x + i, y + offsetY, srcColor);`
-                `}`
-              `}`
-
-          `p5.updatePixels();`
-        `}`
+```
+        function applyGlitch(x, y, w, h, shiftAmount, count0s, count1s) {
+            for (let offsetY = 0; offsetY < h; offsetY++) {
+                let normalizedOffsetY = p5.map(offsetY, 0, h, 0, 1);
+                let ratio = (count0s/count1s);    
+                // Introduce variability based on the normalizedOffsetY
+                let variabilityFactor = p5.map(normalizedOffsetY, 0, 1, ratio, lib.maxDrift(hash));
+                let deterministicRandom = p5.floor(p5.map(p5.noise(normalizedOffsetY * variabilityFactor), 0, 1, -shiftAmount, shiftAmount + 1));                
+                for (let i = 0; i < w; i++) {
+                  let srcX = i;
+                  let srcY = offsetY + deterministicRandom;
+                  srcY = p5.constrain(srcY, 0, p5.height - 1);
+                  let srcColor = p5.get(x + srcX, y + srcY);
+                  p5.set(x + i, y + offsetY, srcColor);
+                }
+              }
+          //this updates the Canvas with the post processor
+          p5.updatePixels();
+        }
+```
 
 Finally, we call the applyGlitch function with a number of variables and close out the inputFn and outputFn:
 
-`        applyGlitch(0, p5.height / (applySize / 2), p5.width, p5.height / (applySize / 2), 10, count0s, count1s); // Apply glitch to the bottom half of the image`
-`    }`
-  `}`
+```
+        applyGlitch(0, p5.height / (applySize / 2), p5.width, p5.height / (applySize / 2), 10, count0s, count1s); // Apply glitch to the bottom half of the image
+    }
+  }
 
