@@ -21,35 +21,37 @@ Next, we set up some data from the Hashes library to use as entropy later in the
 
 Next, we run some binary math to count the number of 0s and 1s in the binary representation of the hash:
 
-`        ////these functions calculate binary math for count0s and count1s`
-             `//counts number of 0s or 1s`
-             `function countOccurrences(string, char) {`
-              `let count = 0;`
-              `for (let i = 0; i < string.length; i++) {`
-                `if (string[i] === char) {`
-                  `count++;`
-                `}`
-              `}`
-              `return count;`
-            `}`
-            `//converts hext to binary with full precision            `
-            `function hexToBinary(hexValue) {`
-              `const hexToBinaryMap = {`
-                `'0': '0000', '1': '0001', '2': '0010', '3': '0011',`
-                `'4': '0100', '5': '0101', '6': '0110', '7': '0111',`
-                `'8': '1000', '9': '1001', 'a': '1010', 'b': '1011',`
-                `'c': '1100', 'd': '1101', 'e': '1110', 'f': '1111'`
-              `};`
-              `let binaryString = '';`
-              `for (let i = 0; i < hexValue.length; i++) {`
-                `const hexDigit = hexValue[i].toLowerCase();`
-                `binaryString += hexToBinaryMap[hexDigit];`
-              `}`
-              `return binaryString;`
-            `}`
-            `let binaryValue = hexToBinary(hash);       `
-            `let count0s = countOccurrences(binaryValue, '0');`
-            `let count1s = countOccurrences(binaryValue, '1');`
+```
+        ////these functions calculate binary math for count0s and count1s
+             //counts number of 0s or 1s
+             function countOccurrences(string, char) {
+              let count = 0;
+              for (let i = 0; i < string.length; i++) {
+                if (string[i] === char) {
+                  count++;
+                }
+              }
+              return count;
+            }
+            //converts hext to binary with full precision            
+            function hexToBinary(hexValue) {
+              const hexToBinaryMap = {
+                '0': '0000', '1': '0001', '2': '0010', '3': '0011',
+                '4': '0100', '5': '0101', '6': '0110', '7': '0111',
+                '8': '1000', '9': '1001', 'a': '1010', 'b': '1011',
+                'c': '1100', 'd': '1101', 'e': '1110', 'f': '1111'
+              };
+              let binaryString = '';
+              for (let i = 0; i < hexValue.length; i++) {
+                const hexDigit = hexValue[i].toLowerCase();
+                binaryString += hexToBinaryMap[hexDigit];
+              }
+              return binaryString;
+            }
+            let binaryValue = hexToBinary(hash);       
+            let count0s = countOccurrences(binaryValue, '0');
+            let count1s = countOccurrences(binaryValue, '1');
+```
 
 This applyGlitch function uses a number of different calculations to provide a *deterministic* glitch to the canvas, based on entropy coming directly from the seed Hash. Specifically, we're using:
 
