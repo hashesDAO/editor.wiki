@@ -7,8 +7,8 @@ To start the script, we use the following code to declare the canvas context tha
 ```  return function(inputFn) {
         return function(outputFn) {
            inputFn(outputFn);
-           p5.loadPixels();```
-
+           p5.loadPixels();
+```
 
 Next, we set up some data from the Hashes library to use as entropy later in the script. Specifically, we're loading the longestStreakOf0s, longestStreakOf1s, and then set a simple if/then statement to choose the largest of the two values:
 
