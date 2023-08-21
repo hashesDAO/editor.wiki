@@ -13,7 +13,7 @@
 
 [Tutorial - Using Entropy to Create a Color Palette](https://github.com/hashesDAO/editor/wiki/Tutorial:-Adding-Entropy-to-Choose-a-Color-Palette)
 
-[Tutorial - Some Color Theory from a seed Hash](https://github.com/hashesDAO/editor/wiki/Tutorial:-Some-Color-Theory-from-a-seed-Hash)
+[Tutorial - Some Color Theory using a seed Hash](https://github.com/hashesDAO/editor/wiki/Tutorial:-Some-Color-Theory-using-a-seed-Hash)
 
 ### About Entropy:
 [Entropy Analysis of Binary Attributes](https://github.com/hashesDAO/editor/wiki/Entropy-Analysis-of-Binary-Attributes)
