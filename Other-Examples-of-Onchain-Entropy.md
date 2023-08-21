@@ -20,7 +20,7 @@ This is how the Jackson collection used the minter's ETH address for its entropy
 ## Creo, ergo sum. The making of Sum by Duane King
 This [excellent article by Duane King](https://duaneking.medium.com/creo-ergo-sum-5397bbab684) describes how he uses various onchain components to derive avatars that represent an Ethereum wallet via Sum. He uses the following for onchain entropy:
 
-<img width="200" alt="Screenshot 2023-08-21 at 1 29 31 PM" src="https://github.com/hashesDAO/editor/assets/70988429/69ffe494-9e62-494b-9b7a-72868b485b4f">
+<img width="125" alt="Screenshot 2023-08-21 at 1 29 31 PM" src="https://github.com/hashesDAO/editor/assets/70988429/69ffe494-9e62-494b-9b7a-72868b485b4f">
 
 
 ***
