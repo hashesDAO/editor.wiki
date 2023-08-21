@@ -24,4 +24,4 @@ This [excellent article by Duane King](https://duaneking.medium.com/creo-ergo-su
 
 
 ***
-We intend to collect more code-based examples of other projects that use onchain entropy. If you'd like to contribute, please send me a DM at [@SydneyJason](https://twitter.com/hall_jason)
+We intend to collect more code-based examples of other projects that use onchain entropy. If you'd like to contribute any content to this little library, please send me a DM at [@SydneyJason](https://twitter.com/hall_jason)
