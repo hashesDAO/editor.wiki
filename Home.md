@@ -1,6 +1,6 @@
 # Welcome to the Hashes Traits 0.9 - Alpha release!
 
-We built the Traits system as a collaborative playground to explore the entropy of on-chain, mainnet [Hashes](https://thehashes.xyz/about). Hashes are an ERC-721 NFT that forms the atomic unit of the Hashes DAO ecosystem.
+We built the Traits system as a collaborative playground to explore the entropy of on-chain data. Specifically, we use mainnet [Hashes](https://thehashes.xyz/about) as seeds for the Traits system. Hashes are an ERC-721 NFT that forms the atomic unit of the Hashes DAO ecosystem.
 
 The Hashes Traits system is envisioned in three parts:
 
@@ -19,7 +19,7 @@ The Traits system renders images using onchain entropy. It does this via a p5.js
 
 We are on a mission to **stamp out random()** functions with the Traits system! This means that the output is fully deterministic (i.e. the image for a given stack of Traits is the same every time every time it is compiled). And all of the p5.js code lives onchain...forever.
 
-This further means that the generative art from the Traits system is always fully onchain. This art lives on Ethereum and doesn't require any third party image hosting.  
+The generative art from the Traits system is always fully onchain. This art lives on Ethereum and doesn't require any third party image hosting.  
 
 #### How it Works
 The Traits engine is built in p5.js. Architecturally, we're using a [Functional Composition](https://en.wikipedia.org/wiki/Function_composition) paradigm. As you start to stack different Traits together, the output of that p5.js script becomes the input for the next p5.js script. 
@@ -27,14 +27,14 @@ The Traits engine is built in p5.js. Architecturally, we're using a [Functional 
 Not only does this architecture harness the entropy available on mainnet, but it also produces an infinitely composable canvas with complex results that would be impossible to program "top-down".
 
 The vision for the Hashes Traits is to integrate three technical systems: 
-* Ethereum for open, immutable storage 
-* Hashes IP management platform & entropy
-* Framework to publish composable smart contracts w/ JS code via scripty.sol
+* Ethereum mainnet for open, immutable storage 
+* Hashes IP management platform & entropy via Hashes NFTs
+* Framework to publish composable, onchain Javascript - by using scripty.sol to publish the Javascript code 
 
 Under the hood, Traits V1 will use the scripty.sol library to push Traits to mainnet. Composable snippets of p5.js that can also be used for an infinite number of applications. 
 
 ### Marketplace
-In the short term we're focused on fostering a community of generative artists who can collaborate with others via onchain scripts. In the future, we can envision a marketplace of curated, generative art that results from Hashes entropy & stacks of Traits. 
+In the short term we're focused on fostering a community of generative artists who can collaborate with others via onchain scripts. In the future, we envision a marketplace of curated, generative art that results from Hashes entropy & stacks of Traits. 
 
 We're technologists and generative art enthusiasts. We're excited about the possibilities of Hashes Traits and can't wait to see what happens when we start collaborating with generative artists.  
 
