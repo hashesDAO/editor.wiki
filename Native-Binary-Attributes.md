@@ -1,4 +1,4 @@
-The Hashes Traits system comes with a set of native binary attributes from seed Hashes, which can be used entropy for your projects. Each seed Hash is a 64-digit hexadecimal number, which can be converted into a 256-digit binary number. TheHashes.xyz has a [visual](https://thehashes.xyz/perceive) and example for these binary attributes.
+The Hashes Traits system comes with a set of native binary attributes from seed Hashes, which can be used entropy for your projects. Each seed Hash is a 64-digit hexadecimal number, which can be converted into a 256-digit binary number. TheHashes.xyz has a [visual](https://thehashes.xyz/perceive) and example for these binary attributes:
 
 <img width="1180" alt="Screenshot 2023-08-22 at 1 51 39 PM" src="https://github.com/hashesDAO/editor/assets/70988429/f5d92cc4-bb66-4e27-ad62-d8a7fe5baa8c">
 
