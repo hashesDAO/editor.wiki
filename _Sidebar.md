@@ -28,5 +28,3 @@
 
 ### More
 [Who We Are](https://github.com/hashesDAO/editor/wiki/Who-we-are)
-
-Glossary
