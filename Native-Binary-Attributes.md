@@ -6,7 +6,7 @@ Here are native binary attributes that Traits supports:
  
 
 ## Leading 0s
-* Length of the streak of 0's at the start of the binary value. Inside
+* Length of the streak of 0's at the start of the binary value.
 * `lib.leading0s(hash)`
 
 ## Leading 1s 
