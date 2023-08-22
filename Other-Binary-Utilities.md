@@ -49,6 +49,7 @@ count0s = countOccurrences(binaryValue, '0');
 count1s = countOccurrences(binaryValue, '1');
 ```
 
+## Function Percent0s & Percent1s
 Finally, we can calculate the percentage of total 0s or 1s in the binary string: 
 ```
 let percent0s = count0s / binaryValue.length;
