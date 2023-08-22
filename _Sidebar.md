@@ -1,4 +1,4 @@
-### Types of Traits
+### Traits Basics
 [Overview of Traits](https://github.com/hashesDAO/editor/wiki/Types-of-Traits)
 
 [Native Binary Attributes](https://github.com/hashesDAO/editor/wiki/Native-Binary-Attributes)
