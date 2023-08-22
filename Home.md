@@ -38,4 +38,7 @@ In the short term we're focused on fostering a community of generative artists w
 
 We're technologists and generative art enthusiasts. We're excited about the possibilities of Hashes Traits and can't wait to see what happens when we start collaborating with generative artists.  
 
+### How to Get Started
+We're glad you're here! Please check out this [Brief Overview](https://github.com/hashesDAO/editor/wiki/How-to-Get-Started/) for how to start playing with Traits. 
+
 ![](https://github.com/hashesDAO/editor/assets/70988429/1589f725-3ac2-434a-b163-404df46aed4e)
