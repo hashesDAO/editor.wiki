@@ -3,7 +3,7 @@
 
 [Native Binary Attributes](https://github.com/hashesDAO/editor/wiki/Native-Binary-Attributes)
 
-[Complex Binary Attributes](https://github.com/hashesDAO/editor/wiki/Complex-Binary-Attributes)
+[Other Binary Utilities](https://github.com/hashesDAO/editor/wiki/Other-Binary-Utilities)
 
 
 ### Tutorials
