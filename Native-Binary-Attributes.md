@@ -33,7 +33,7 @@ Here are native binary attributes that Traits supports:
 * The furthest distance (either left or right) traveled from the center of the binary tree branch.
 * `lib.maxDrift(hash)`
 
-
+To explore some additional binary attributes that can be constructed with these simple attributes, see [Complex Binary Attributes](https://github.com/hashesDAO/editor/wiki/Complex-Binary-Attributes), or check out [Entropy Analysis of Binary Attributes](https://github.com/hashesDAO/editor/wiki/Entropy-Analysis-of-Binary-Attributes) for some high level statistics.
 
 
 
