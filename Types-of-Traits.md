@@ -18,3 +18,5 @@ These traits repeat the execution of a given set of traits, allowing for the cre
 
 ### Post-processor Traits: 
 These traits are responsible for performing any final modifications to the canvas context after all other traits have been executed. They can be used to apply filters, rearrange pixels, or perform any other necessary cleanup tasks. [Post-processor Traits](https://github.com/hashesDAO/editor/wiki/Tutorial-%E2%80%90-Post-Processor-Traits) take a canvas context as input, modify it, and then return it as output.
+
+Next up, see the [Native Binary Attributes](https://github.com/hashesDAO/editor/wiki/Native-Binary-Attributes) that come out of the box with Hashes Traits.
