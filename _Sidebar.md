@@ -1,6 +1,8 @@
 ### Types of Traits
 [Overview of Traits](https://github.com/hashesDAO/editor/wiki/Types-of-Traits)
 
+[Native Binary Attributes](https://github.com/hashesDAO/editor/wiki/Native-Binary-Attributes)
+
 
 ### Tutorials
 [Tutorial - Pre Processor Traits](https://github.com/hashesDAO/editor/wiki/Tutorial-%E2%80%90-Pre%E2%80%90Processor-Traits)
