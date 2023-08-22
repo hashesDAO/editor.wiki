@@ -3,6 +3,8 @@
 
 [Native Binary Attributes](https://github.com/hashesDAO/editor/wiki/Native-Binary-Attributes)
 
+[Complex Binary Attributes](https://github.com/hashesDAO/editor/wiki/Complex-Binary-Attributes)
+
 
 ### Tutorials
 [Tutorial - Pre Processor Traits](https://github.com/hashesDAO/editor/wiki/Tutorial-%E2%80%90-Pre%E2%80%90Processor-Traits)
