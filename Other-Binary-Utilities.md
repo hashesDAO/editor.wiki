@@ -1,6 +1,5 @@
 In this tutorial, we show a few ways to combine the [Native Binary Attributes](https://github.com/hashesDAO/editor/wiki/Native-Binary-Attributes) to give you more ways to add entropy into your Traits project.
 
-## Function to Count 0s and 1s
 This simple p5.js code snippet sets up some variables:
 
 ```
@@ -14,6 +13,7 @@ Next we slice off the "0x" part of the hexadecimal Hash value:
 hexValue = hexValue.slice(2);
 ```
 
+## Function hexToBinary
 This function converts the 64-digit hexadecimal value into binary code with full precision (without the binary map, Javascript's `bigint` will fail around 56 characters. 
 ```
 function hexToBinary(hexValue) {
@@ -33,6 +33,7 @@ function hexToBinary(hexValue) {
 let binaryValue = hexToBinary(hexValue);   
 ```
 
+## Function to Count 0s and 1s
 Now that we have the `binaryValue`, we can create a function to count the 0s or 1s:
 ```
 function countOccurrences(string, char) {
